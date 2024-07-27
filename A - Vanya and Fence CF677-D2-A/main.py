@@ -1,5 +1,6 @@
 
 
+import utils.session
 wall=int(input("Enter the Wall: "))
 numPersone=int(input("Enter the number of friends: "))
 reults=0
